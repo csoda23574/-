@@ -1,0 +1,90 @@
+324 INFO: PyInstaller: 6.14.1, contrib hooks: 2026.2
+324 INFO: Python: 3.13.12
+354 INFO: Platform: Windows-11-10.0.26200-SP0
+355 INFO: Python environment: C:\Users\Csoda23574\Desktop\WorkSpace\.venv
+356 INFO: wrote C:\Users\Csoda23574\Desktop\WorkSpace\TossScriptRecorder.spec
+359 INFO: Removing temporary files and cleaning cache in C:\Users\Csoda23574\AppData\Local\pyinstaller
+363 INFO: Module search paths (PYTHONPATH):
+['C:\\Users\\Csoda23574\\Desktop\\WorkSpace',
+ 'C:\\Program '
+ 'Files\\WindowsApps\\PythonSoftwareFoundation.Python.3.13_3.13.3312.0_x64__qbz5n2kfra8p0\\python313.zip',
+ 'C:\\Program '
+ 'Files\\WindowsApps\\PythonSoftwareFoundation.Python.3.13_3.13.3312.0_x64__qbz5n2kfra8p0\\DLLs',
+ 'C:\\Program '
+ 'Files\\WindowsApps\\PythonSoftwareFoundation.Python.3.13_3.13.3312.0_x64__qbz5n2kfra8p0\\Lib',
+ 'C:\\Program '
+ 'Files\\WindowsApps\\PythonSoftwareFoundation.Python.3.13_3.13.3312.0_x64__qbz5n2kfra8p0',
+ 'C:\\Users\\Csoda23574\\Desktop\\WorkSpace\\.venv',
+ 'C:\\Users\\Csoda23574\\Desktop\\WorkSpace\\.venv\\Lib\\site-packages',
+ 'C:\\Users\\Csoda23574\\Desktop\\WorkSpace']
+1147 INFO: Appending 'datas' from .spec
+1148 INFO: checking Analysis
+1148 INFO: Building Analysis because Analysis-00.toc is non existent
+1148 INFO: Running Analysis Analysis-00.toc
+1148 INFO: Target bytecode optimization level: 0
+1148 INFO: Initializing module dependency graph...
+1149 INFO: Initializing module graph hook caches...
+1166 INFO: Analyzing modules for base_library.zip ...
+3837 INFO: Processing standard module hook 'hook-encodings.py' from 'C:\\Users\\Csoda23574\\Desktop\\WorkSpace\\.venv\\Lib\\site-packages\\PyInstaller\\hooks'
+5869 INFO: Processing standard module hook 'hook-pickle.py' from 'C:\\Users\\Csoda23574\\Desktop\\WorkSpace\\.venv\\Lib\\site-packages\\PyInstaller\\hooks'
+6959 INFO: Processing standard module hook 'hook-heapq.py' from 'C:\\Users\\Csoda23574\\Desktop\\WorkSpace\\.venv\\Lib\\site-packages\\PyInstaller\\hooks'
+7444 INFO: Caching module dependency graph...
+7481 INFO: Looking for Python shared library...
+7482 INFO: Using Python shared library: C:\Program Files\WindowsApps\PythonSoftwareFoundation.Python.3.13_3.13.3312.0_x64__qbz5n2kfra8p0\python313.dll
+7482 INFO: Analyzing C:\Users\Csoda23574\Desktop\WorkSpace\app.py
+7563 INFO: Processing standard module hook 'hook-platform.py' from 'C:\\Users\\Csoda23574\\Desktop\\WorkSpace\\.venv\\Lib\\site-packages\\PyInstaller\\hooks'
+7609 INFO: Processing standard module hook 'hook-sysconfig.py' from 'C:\\Users\\Csoda23574\\Desktop\\WorkSpace\\.venv\\Lib\\site-packages\\PyInstaller\\hooks'
+7673 INFO: Processing standard module hook 'hook-numpy.py' from 'C:\\Users\\Csoda23574\\Desktop\\WorkSpace\\.venv\\Lib\\site-packages\\PyInstaller\\hooks'
+8256 INFO: Processing standard module hook 'hook-difflib.py' from 'C:\\Users\\Csoda23574\\Desktop\\WorkSpace\\.venv\\Lib\\site-packages\\PyInstaller\\hooks'
+8493 INFO: Processing standard module hook 'hook-multiprocessing.util.py' from 'C:\\Users\\Csoda23574\\Desktop\\WorkSpace\\.venv\\Lib\\site-packages\\PyInstaller\\hooks'
+8760 INFO: Processing standard module hook 'hook-xml.py' from 'C:\\Users\\Csoda23574\\Desktop\\WorkSpace\\.venv\\Lib\\site-packages\\PyInstaller\\hooks'
+11780 INFO: Processing pre-safe-import-module hook 'hook-typing_extensions.py' from 'C:\\Users\\Csoda23574\\Desktop\\WorkSpace\\.venv\\Lib\\site-packages\\PyInstaller\\hooks\\pre_safe_import_module'
+11782 INFO: SetuptoolsInfo: initializing cached setuptools info...
+13873 INFO: Processing standard module hook 'hook-sounddevice.py' from 'C:\\Users\\Csoda23574\\Desktop\\WorkSpace\\.venv\\Lib\\site-packages\\_pyinstaller_hooks_contrib\\stdhooks'
+13887 INFO: Processing standard module hook 'hook-PySide6.py' from 'C:\\Users\\Csoda23574\\Desktop\\WorkSpace\\.venv\\Lib\\site-packages\\PyInstaller\\hooks'
+14247 INFO: Processing standard module hook 'hook-shiboken6.py' from 'C:\\Users\\Csoda23574\\Desktop\\WorkSpace\\.venv\\Lib\\site-packages\\PyInstaller\\hooks'
+14485 INFO: Processing standard module hook 'hook-PySide6.QtNetwork.py' from 'C:\\Users\\Csoda23574\\Desktop\\WorkSpace\\.venv\\Lib\\site-packages\\PyInstaller\\hooks'
+16081 INFO: Processing standard module hook 'hook-PySide6.QtCore.py' from 'C:\\Users\\Csoda23574\\Desktop\\WorkSpace\\.venv\\Lib\\site-packages\\PyInstaller\\hooks'
+17278 INFO: Processing standard module hook 'hook-PySide6.QtWidgets.py' from 'C:\\Users\\Csoda23574\\Desktop\\WorkSpace\\.venv\\Lib\\site-packages\\PyInstaller\\hooks'
+18691 INFO: Processing standard module hook 'hook-PySide6.QtGui.py' from 'C:\\Users\\Csoda23574\\Desktop\\WorkSpace\\.venv\\Lib\\site-packages\\PyInstaller\\hooks'
+19409 INFO: Processing module hooks (post-graph stage)...
+19480 INFO: Performing binary vs. data reclassification (121 entries)
+19506 INFO: Looking for ctypes DLLs
+19541 INFO: Analyzing run-time hooks ...
+19543 INFO: Including run-time hook 'pyi_rth_inspect.py' from 'C:\\Users\\Csoda23574\\Desktop\\WorkSpace\\.venv\\Lib\\site-packages\\PyInstaller\\hooks\\rthooks'
+19546 INFO: Including run-time hook 'pyi_rth_pyside6.py' from 'C:\\Users\\Csoda23574\\Desktop\\WorkSpace\\.venv\\Lib\\site-packages\\PyInstaller\\hooks\\rthooks'
+19549 INFO: Processing pre-find-module-path hook 'hook-_pyi_rth_utils.py' from 'C:\\Users\\Csoda23574\\Desktop\\WorkSpace\\.venv\\Lib\\site-packages\\PyInstaller\\hooks\\pre_find_module_path'
+19551 INFO: Processing standard module hook 'hook-_pyi_rth_utils.py' from 'C:\\Users\\Csoda23574\\Desktop\\WorkSpace\\.venv\\Lib\\site-packages\\PyInstaller\\hooks'
+19554 INFO: Including run-time hook 'pyi_rth_pkgutil.py' from 'C:\\Users\\Csoda23574\\Desktop\\WorkSpace\\.venv\\Lib\\site-packages\\PyInstaller\\hooks\\rthooks'
+19556 INFO: Including run-time hook 'pyi_rth_multiprocessing.py' from 'C:\\Users\\Csoda23574\\Desktop\\WorkSpace\\.venv\\Lib\\site-packages\\PyInstaller\\hooks\\rthooks'
+19567 INFO: Creating base_library.zip...
+19612 INFO: Looking for dynamic libraries
+20316 INFO: Extra DLL search directories (AddDllDirectory): ['C:\\Users\\Csoda23574\\Desktop\\WorkSpace\\.venv\\Lib\\site-packages\\shiboken6', 'C:\\Users\\Csoda23574\\Desktop\\WorkSpace\\.venv\\Lib\\site-packages\\numpy.libs']
+20316 INFO: Extra DLL search directories (PATH): ['C:\\Users\\Csoda23574\\Desktop\\WorkSpace\\.venv\\Lib\\site-packages\\PySide6']
+22435 INFO: Warnings written to C:\Users\Csoda23574\Desktop\WorkSpace\build\TossScriptRecorder\warn-TossScriptRecorder.txt
+22490 INFO: Graph cross-reference written to C:\Users\Csoda23574\Desktop\WorkSpace\build\TossScriptRecorder\xref-TossScriptRecorder.html
+22532 INFO: checking PYZ
+22532 INFO: Building PYZ because PYZ-00.toc is non existent
+22532 INFO: Building PYZ (ZlibArchive) C:\Users\Csoda23574\Desktop\WorkSpace\build\TossScriptRecorder\PYZ-00.pyz
+23400 INFO: Building PYZ (ZlibArchive) C:\Users\Csoda23574\Desktop\WorkSpace\build\TossScriptRecorder\PYZ-00.pyz completed successfully.
+23410 INFO: checking PKG
+23410 INFO: Building PKG because PKG-00.toc is non existent
+23411 INFO: Building PKG (CArchive) TossScriptRecorder.pkg
+23488 INFO: Building PKG (CArchive) TossScriptRecorder.pkg completed successfully.
+23489 INFO: Bootloader C:\Users\Csoda23574\Desktop\WorkSpace\.venv\Lib\site-packages\PyInstaller\bootloader\Windows-64bit-intel\runw.exe
+23489 INFO: checking EXE
+23489 INFO: Building EXE because EXE-00.toc is non existent
+23489 INFO: Building EXE from EXE-00.toc
+23489 INFO: Copying bootloader EXE to C:\Users\Csoda23574\Desktop\WorkSpace\build\TossScriptRecorder\TossScriptRecorder.exe
+23593 INFO: Copying icon to EXE
+23688 INFO: Copying 0 resources to EXE
+23688 INFO: Embedding manifest in EXE
+23700 INFO: Appending PKG archive to EXE
+23902 INFO: Fixing EXE headers
+25428 INFO: Building EXE from EXE-00.toc completed successfully.
+25438 INFO: checking COLLECT
+25438 INFO: Building COLLECT because COLLECT-00.toc is non existent
+25438 INFO: Removing dir C:\Users\Csoda23574\Desktop\WorkSpace\dist\TossScriptRecorder
+25447 INFO: Building COLLECT COLLECT-00.toc
+26935 INFO: Building COLLECT COLLECT-00.toc completed successfully.
+26941 INFO: Build complete! The results are available in: C:\Users\Csoda23574\Desktop\WorkSpace\dist

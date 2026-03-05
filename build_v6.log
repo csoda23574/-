@@ -1,0 +1,89 @@
+170 INFO: PyInstaller: 6.14.1, contrib hooks: 2026.2
+170 INFO: Python: 3.13.12
+196 INFO: Platform: Windows-11-10.0.26200-SP0
+196 INFO: Python environment: C:\Users\Csoda23574\Desktop\WorkSpace\.venv
+197 INFO: wrote C:\Users\Csoda23574\Desktop\WorkSpace\TossScriptRecorder_v6.spec
+200 INFO: Removing temporary files and cleaning cache in C:\Users\Csoda23574\AppData\Local\pyinstaller
+210 INFO: Module search paths (PYTHONPATH):
+['C:\\Users\\Csoda23574\\Desktop\\WorkSpace',
+ 'C:\\Program '
+ 'Files\\WindowsApps\\PythonSoftwareFoundation.Python.3.13_3.13.3312.0_x64__qbz5n2kfra8p0\\python313.zip',
+ 'C:\\Program '
+ 'Files\\WindowsApps\\PythonSoftwareFoundation.Python.3.13_3.13.3312.0_x64__qbz5n2kfra8p0\\DLLs',
+ 'C:\\Program '
+ 'Files\\WindowsApps\\PythonSoftwareFoundation.Python.3.13_3.13.3312.0_x64__qbz5n2kfra8p0\\Lib',
+ 'C:\\Program '
+ 'Files\\WindowsApps\\PythonSoftwareFoundation.Python.3.13_3.13.3312.0_x64__qbz5n2kfra8p0',
+ 'C:\\Users\\Csoda23574\\Desktop\\WorkSpace\\.venv',
+ 'C:\\Users\\Csoda23574\\Desktop\\WorkSpace\\.venv\\Lib\\site-packages',
+ 'C:\\Users\\Csoda23574\\Desktop\\WorkSpace']
+712 INFO: Appending 'datas' from .spec
+714 INFO: checking Analysis
+715 INFO: Building Analysis because Analysis-00.toc is non existent
+715 INFO: Running Analysis Analysis-00.toc
+716 INFO: Target bytecode optimization level: 0
+716 INFO: Initializing module dependency graph...
+717 INFO: Initializing module graph hook caches...
+729 INFO: Analyzing modules for base_library.zip ...
+2321 INFO: Processing standard module hook 'hook-encodings.py' from 'C:\\Users\\Csoda23574\\Desktop\\WorkSpace\\.venv\\Lib\\site-packages\\PyInstaller\\hooks'
+3048 INFO: Processing standard module hook 'hook-heapq.py' from 'C:\\Users\\Csoda23574\\Desktop\\WorkSpace\\.venv\\Lib\\site-packages\\PyInstaller\\hooks'
+4170 INFO: Processing standard module hook 'hook-pickle.py' from 'C:\\Users\\Csoda23574\\Desktop\\WorkSpace\\.venv\\Lib\\site-packages\\PyInstaller\\hooks'
+5547 INFO: Caching module dependency graph...
+5581 INFO: Looking for Python shared library...
+5581 INFO: Using Python shared library: C:\Program Files\WindowsApps\PythonSoftwareFoundation.Python.3.13_3.13.3312.0_x64__qbz5n2kfra8p0\python313.dll
+5581 INFO: Analyzing C:\Users\Csoda23574\Desktop\WorkSpace\app.py
+5659 INFO: Processing standard module hook 'hook-platform.py' from 'C:\\Users\\Csoda23574\\Desktop\\WorkSpace\\.venv\\Lib\\site-packages\\PyInstaller\\hooks'
+5697 INFO: Processing standard module hook 'hook-sysconfig.py' from 'C:\\Users\\Csoda23574\\Desktop\\WorkSpace\\.venv\\Lib\\site-packages\\PyInstaller\\hooks'
+5753 INFO: Processing standard module hook 'hook-numpy.py' from 'C:\\Users\\Csoda23574\\Desktop\\WorkSpace\\.venv\\Lib\\site-packages\\PyInstaller\\hooks'
+6308 INFO: Processing standard module hook 'hook-difflib.py' from 'C:\\Users\\Csoda23574\\Desktop\\WorkSpace\\.venv\\Lib\\site-packages\\PyInstaller\\hooks'
+6558 INFO: Processing standard module hook 'hook-multiprocessing.util.py' from 'C:\\Users\\Csoda23574\\Desktop\\WorkSpace\\.venv\\Lib\\site-packages\\PyInstaller\\hooks'
+6815 INFO: Processing standard module hook 'hook-xml.py' from 'C:\\Users\\Csoda23574\\Desktop\\WorkSpace\\.venv\\Lib\\site-packages\\PyInstaller\\hooks'
+10043 INFO: Processing pre-safe-import-module hook 'hook-typing_extensions.py' from 'C:\\Users\\Csoda23574\\Desktop\\WorkSpace\\.venv\\Lib\\site-packages\\PyInstaller\\hooks\\pre_safe_import_module'
+10044 INFO: SetuptoolsInfo: initializing cached setuptools info...
+12171 INFO: Processing standard module hook 'hook-sounddevice.py' from 'C:\\Users\\Csoda23574\\Desktop\\WorkSpace\\.venv\\Lib\\site-packages\\_pyinstaller_hooks_contrib\\stdhooks'
+12181 INFO: Processing standard module hook 'hook-PySide6.py' from 'C:\\Users\\Csoda23574\\Desktop\\WorkSpace\\.venv\\Lib\\site-packages\\PyInstaller\\hooks'
+12620 INFO: Processing standard module hook 'hook-shiboken6.py' from 'C:\\Users\\Csoda23574\\Desktop\\WorkSpace\\.venv\\Lib\\site-packages\\PyInstaller\\hooks'
+12840 INFO: Processing standard module hook 'hook-PySide6.QtNetwork.py' from 'C:\\Users\\Csoda23574\\Desktop\\WorkSpace\\.venv\\Lib\\site-packages\\PyInstaller\\hooks'
+14566 INFO: Processing standard module hook 'hook-PySide6.QtCore.py' from 'C:\\Users\\Csoda23574\\Desktop\\WorkSpace\\.venv\\Lib\\site-packages\\PyInstaller\\hooks'
+15816 INFO: Processing standard module hook 'hook-PySide6.QtWidgets.py' from 'C:\\Users\\Csoda23574\\Desktop\\WorkSpace\\.venv\\Lib\\site-packages\\PyInstaller\\hooks'
+17366 INFO: Processing standard module hook 'hook-PySide6.QtGui.py' from 'C:\\Users\\Csoda23574\\Desktop\\WorkSpace\\.venv\\Lib\\site-packages\\PyInstaller\\hooks'
+18067 INFO: Processing module hooks (post-graph stage)...
+18122 INFO: Performing binary vs. data reclassification (121 entries)
+18148 INFO: Looking for ctypes DLLs
+18188 INFO: Analyzing run-time hooks ...
+18190 INFO: Including run-time hook 'pyi_rth_inspect.py' from 'C:\\Users\\Csoda23574\\Desktop\\WorkSpace\\.venv\\Lib\\site-packages\\PyInstaller\\hooks\\rthooks'
+18193 INFO: Including run-time hook 'pyi_rth_pyside6.py' from 'C:\\Users\\Csoda23574\\Desktop\\WorkSpace\\.venv\\Lib\\site-packages\\PyInstaller\\hooks\\rthooks'
+18195 INFO: Processing pre-find-module-path hook 'hook-_pyi_rth_utils.py' from 'C:\\Users\\Csoda23574\\Desktop\\WorkSpace\\.venv\\Lib\\site-packages\\PyInstaller\\hooks\\pre_find_module_path'
+18199 INFO: Processing standard module hook 'hook-_pyi_rth_utils.py' from 'C:\\Users\\Csoda23574\\Desktop\\WorkSpace\\.venv\\Lib\\site-packages\\PyInstaller\\hooks'
+18202 INFO: Including run-time hook 'pyi_rth_pkgutil.py' from 'C:\\Users\\Csoda23574\\Desktop\\WorkSpace\\.venv\\Lib\\site-packages\\PyInstaller\\hooks\\rthooks'
+18204 INFO: Including run-time hook 'pyi_rth_multiprocessing.py' from 'C:\\Users\\Csoda23574\\Desktop\\WorkSpace\\.venv\\Lib\\site-packages\\PyInstaller\\hooks\\rthooks'
+18214 INFO: Creating base_library.zip...
+18260 INFO: Looking for dynamic libraries
+18987 INFO: Extra DLL search directories (AddDllDirectory): ['C:\\Users\\Csoda23574\\Desktop\\WorkSpace\\.venv\\Lib\\site-packages\\shiboken6', 'C:\\Users\\Csoda23574\\Desktop\\WorkSpace\\.venv\\Lib\\site-packages\\numpy.libs']
+18988 INFO: Extra DLL search directories (PATH): ['C:\\Users\\Csoda23574\\Desktop\\WorkSpace\\.venv\\Lib\\site-packages\\PySide6']
+20766 INFO: Warnings written to C:\Users\Csoda23574\Desktop\WorkSpace\build\TossScriptRecorder_v6\warn-TossScriptRecorder_v6.txt
+20798 INFO: Graph cross-reference written to C:\Users\Csoda23574\Desktop\WorkSpace\build\TossScriptRecorder_v6\xref-TossScriptRecorder_v6.html
+20826 INFO: checking PYZ
+20826 INFO: Building PYZ because PYZ-00.toc is non existent
+20826 INFO: Building PYZ (ZlibArchive) C:\Users\Csoda23574\Desktop\WorkSpace\build\TossScriptRecorder_v6\PYZ-00.pyz
+21375 INFO: Building PYZ (ZlibArchive) C:\Users\Csoda23574\Desktop\WorkSpace\build\TossScriptRecorder_v6\PYZ-00.pyz completed successfully.
+21385 INFO: checking PKG
+21385 INFO: Building PKG because PKG-00.toc is non existent
+21385 INFO: Building PKG (CArchive) TossScriptRecorder_v6.pkg
+21453 INFO: Building PKG (CArchive) TossScriptRecorder_v6.pkg completed successfully.
+21455 INFO: Bootloader C:\Users\Csoda23574\Desktop\WorkSpace\.venv\Lib\site-packages\PyInstaller\bootloader\Windows-64bit-intel\runw.exe
+21455 INFO: checking EXE
+21456 INFO: Building EXE because EXE-00.toc is non existent
+21456 INFO: Building EXE from EXE-00.toc
+21456 INFO: Copying bootloader EXE to C:\Users\Csoda23574\Desktop\WorkSpace\build\TossScriptRecorder_v6\TossScriptRecorder_v6.exe
+21558 INFO: Copying icon to EXE
+21647 INFO: Copying 0 resources to EXE
+21648 INFO: Embedding manifest in EXE
+21659 INFO: Appending PKG archive to EXE
+21811 INFO: Fixing EXE headers
+23908 INFO: Building EXE from EXE-00.toc completed successfully.
+23916 INFO: checking COLLECT
+23916 INFO: Building COLLECT because COLLECT-00.toc is non existent
+23917 INFO: Building COLLECT COLLECT-00.toc
+25262 INFO: Building COLLECT COLLECT-00.toc completed successfully.
+25266 INFO: Build complete! The results are available in: C:\Users\Csoda23574\Desktop\WorkSpace\dist

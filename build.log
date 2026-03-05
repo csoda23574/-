@@ -1,0 +1,28 @@
+196 INFO: PyInstaller: 6.14.1, contrib hooks: 2026.2
+196 INFO: Python: 3.13.12
+229 INFO: Platform: Windows-11-10.0.26200-SP0
+229 INFO: Python environment: C:\Users\Csoda23574\Desktop\WorkSpace\.venv
+230 INFO: wrote C:\Users\Csoda23574\Desktop\WorkSpace\TossScriptRecorder.spec
+235 INFO: Module search paths (PYTHONPATH):
+['C:\\Users\\Csoda23574\\Desktop\\WorkSpace',
+ 'C:\\Program '
+ 'Files\\WindowsApps\\PythonSoftwareFoundation.Python.3.13_3.13.3312.0_x64__qbz5n2kfra8p0\\python313.zip',
+ 'C:\\Program '
+ 'Files\\WindowsApps\\PythonSoftwareFoundation.Python.3.13_3.13.3312.0_x64__qbz5n2kfra8p0\\DLLs',
+ 'C:\\Program '
+ 'Files\\WindowsApps\\PythonSoftwareFoundation.Python.3.13_3.13.3312.0_x64__qbz5n2kfra8p0\\Lib',
+ 'C:\\Program '
+ 'Files\\WindowsApps\\PythonSoftwareFoundation.Python.3.13_3.13.3312.0_x64__qbz5n2kfra8p0',
+ 'C:\\Users\\Csoda23574\\Desktop\\WorkSpace\\.venv',
+ 'C:\\Users\\Csoda23574\\Desktop\\WorkSpace\\.venv\\Lib\\site-packages',
+ 'C:\\Users\\Csoda23574\\Desktop\\WorkSpace']
+1016 INFO: checking Analysis
+1144 INFO: checking PYZ
+1200 INFO: checking PKG
+1229 INFO: Bootloader C:\Users\Csoda23574\Desktop\WorkSpace\.venv\Lib\site-packages\PyInstaller\bootloader\Windows-64bit-intel\runw.exe
+1229 INFO: checking EXE
+1276 INFO: checking COLLECT
+1311 INFO: Removing dir C:\Users\Csoda23574\Desktop\WorkSpace\dist\TossScriptRecorder
+1376 INFO: Building COLLECT COLLECT-00.toc
+1596 INFO: Building COLLECT COLLECT-00.toc completed successfully.
+1599 INFO: Build complete! The results are available in: C:\Users\Csoda23574\Desktop\WorkSpace\dist
